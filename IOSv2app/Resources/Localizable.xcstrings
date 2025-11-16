@@ -1,0 +1,644 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%.0f%%" : {
+
+    },
+    "%@ · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "%@%%" : {
+
+    },
+    "%lld" : {
+
+    },
+    "%lld chars" : {
+
+    },
+    "%lld shown" : {
+
+    },
+    "%lld words" : {
+
+    },
+    "%lld%%" : {
+
+    },
+    "1.0.0" : {
+
+    },
+    "2025.11.08" : {
+
+    },
+    "About WriterMood" : {
+
+    },
+    "Adaptive theme changes colors based on your detected writing mood" : {
+
+    },
+    "All Time" : {
+
+    },
+    "Analytics" : {
+
+    },
+    "analytics.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Analytics"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Análisis"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Analytiques"
+          }
+        }
+      }
+    },
+    "Another idea" : {
+
+    },
+    "app.name" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WriterMood"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WriterMood"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WriterMood"
+          }
+        }
+      }
+    },
+    "Appearance" : {
+
+    },
+    "Are you sure you want to delete this note? This action cannot be undone." : {
+
+    },
+    "Auto-detect Mood" : {
+
+    },
+    "Automatically detect mood from your writing" : {
+
+    },
+    "Back" : {
+
+    },
+    "Backup to iCloud" : {
+
+    },
+    "Build" : {
+
+    },
+    "button.cancel" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancelar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Annuler"
+          }
+        }
+      }
+    },
+    "button.delete" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eliminar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimer"
+          }
+        }
+      }
+    },
+    "button.done" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Done"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hecho"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terminé"
+          }
+        }
+      }
+    },
+    "button.save" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guardar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enregistrer"
+          }
+        }
+      }
+    },
+    "Cancel" : {
+
+    },
+    "Choose Theme" : {
+
+    },
+    "Configure app preferences" : {
+
+    },
+    "Connected to Health" : {
+
+    },
+    "Convert to Checklist" : {
+
+    },
+    "Count" : {
+
+    },
+    "Daily prompt" : {
+
+    },
+    "Daily Word Goal" : {
+
+    },
+    "Dark Mode" : {
+
+    },
+    "Data" : {
+
+    },
+    "Date" : {
+
+    },
+    "Day" : {
+
+    },
+    "Default Mood" : {
+
+    },
+    "Delete" : {
+
+    },
+    "Delete Note?" : {
+
+    },
+    "Detected Mood" : {
+
+    },
+    "Disable Checklist" : {
+
+    },
+    "Discover insights from your writing" : {
+
+    },
+    "Discover your emotional patterns" : {
+
+    },
+    "Discover your emotional patterns through writing with real-time mood detection and beautiful analytics." : {
+
+    },
+    "Done" : {
+
+    },
+    "Duplicate" : {
+
+    },
+    "Edit name" : {
+
+    },
+    "Export Notes" : {
+
+    },
+    "Favorite mood: %@" : {
+
+    },
+    "Focus Moods" : {
+
+    },
+    "Font Size" : {
+
+    },
+    "HealthKit is not available on this device" : {
+
+    },
+    "healthkit.authorize" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Authorize HealthKit"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autorizar HealthKit"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autoriser HealthKit"
+          }
+        }
+      }
+    },
+    "healthkit.track.writing" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Track Writing in Health"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rastrear Escritura en Salud"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suivre l'Écriture dans la Santé"
+          }
+        }
+      }
+    },
+    "home.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "My Notes"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mis Notas"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mes Notes"
+          }
+        }
+      }
+    },
+    "Insert Timestamp" : {
+
+    },
+    "Last 7 Notes" : {
+
+    },
+    "List item" : {
+
+    },
+    "Love WriterMood?" : {
+
+    },
+    "Mood Distribution" : {
+
+    },
+    "Mood Flow Over Time" : {
+
+    },
+    "Mood score" : {
+
+    },
+    "Mood Trend" : {
+
+    },
+    "More" : {
+
+    },
+    "My Notes" : {
+
+    },
+    "No data yet" : {
+
+    },
+    "No notes yet" : {
+
+    },
+    "No Notes Yet" : {
+
+    },
+    "Not now" : {
+
+    },
+    "Note" : {
+
+    },
+    "note.content.placeholder" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start typing…"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comienza a escribir…"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Commencez à taper…"
+          }
+        }
+      }
+    },
+    "note.new" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "New Note"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nueva Nota"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nouvelle Note"
+          }
+        }
+      }
+    },
+    "note.title.placeholder" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Title"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Título"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Titre"
+          }
+        }
+      }
+    },
+    "Notes" : {
+
+    },
+    "Profile" : {
+
+    },
+    "Rate WriterMood" : {
+
+    },
+    "Recent Moods" : {
+
+    },
+    "Recent notes" : {
+
+    },
+    "Review" : {
+
+    },
+    "Save" : {
+
+    },
+    "Save writing sessions as mindful activities" : {
+
+    },
+    "Search notes, moods, keywords…" : {
+
+    },
+    "search.placeholder" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Search notes..."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buscar notas..."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechercher des notes..."
+          }
+        }
+      }
+    },
+    "Serif Body" : {
+
+    },
+    "Settings" : {
+
+    },
+    "settings.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Settings"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configuración"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paramètres"
+          }
+        }
+      }
+    },
+    "Standard Body" : {
+
+    },
+    "Start typing…" : {
+
+    },
+    "Start writing" : {
+
+    },
+    "Start writing a few notes to unlock meaningful insights." : {
+
+    },
+    "Starting mood when auto-detection is off" : {
+
+    },
+    "System" : {
+
+    },
+    "Tap the + button to create your first note\nand discover your writing mood" : {
+
+    },
+    "Tap the plus button to capture your first thought." : {
+
+    },
+    "Theme Color" : {
+
+    },
+    "Title" : {
+
+    },
+    "Track Writing in Health" : {
+
+    },
+    "Update your name" : {
+
+    },
+    "Version" : {
+
+    },
+    "Version 1.0.0" : {
+
+    },
+    "View your writing statistics and insights" : {
+
+    },
+    "Writer's Studio" : {
+
+    },
+    "WriterMood" : {
+
+    },
+    "WriterMood - Your AI-Powered Creative Companion" : {
+
+    },
+    "Writing Cadence" : {
+
+    },
+    "Your emotional creative companion" : {
+
+    },
+    "Your Emotional Patterns" : {
+
+    },
+    "Your emotional writing companion. Capture thoughts, track moods, and discover your writing patterns." : {
+
+    },
+    "Your feedback helps us improve and helps other writers discover their emotional rhythm." : {
+
+    },
+    "Your Journey" : {
+
+    },
+    "Your name" : {
+
+    },
+    "Your Writing Journey" : {
+
+    },
+    "Your Writing Mood Journey" : {
+
+    }
+  },
+  "version" : "1.0"
+}

@@ -2,20 +2,15 @@
 //  ContentView.swift
 //  IOSv2app
 //
-//  Created by Buddhi Sandeepa on 2025-11-08.
+//  WriterMood - Legacy file (now using HomeView as main entry)
 //
 
 import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+        Text("WriterMood")
+            .font(.title)
     }
 }
 

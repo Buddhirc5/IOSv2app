@@ -2,16 +2,20 @@
 //  IOSv2appApp.swift
 //  IOSv2app
 //
-//  Created by Buddhi Sandeepa on 2025-11-08.
+//  WriterMood - AI-Powered Creative Companion
 //
 
 import SwiftUI
+import SwiftData
 
 @main
 struct IOSv2appApp: App {
+    @State private var appState = AppState()
+    
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            MainAppView(appState: appState)
         }
+        .modelContainer(for: Note.self)
     }
 }
